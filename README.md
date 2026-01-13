@@ -67,5 +67,5 @@ A feature-rich Flutter Nutrition Tracker application that helps users log daily 
 
 
 ## 👨‍💻 Author
-Anish
+Rahul
 
